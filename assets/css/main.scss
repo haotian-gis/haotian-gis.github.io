@@ -355,6 +355,22 @@ h1:before, .anchor:before {
     margin: 0;
 }
 
+.ht-news-toggle {
+    margin-top: 0.6rem;
+    border: 1px solid var(--ht-line);
+    border-radius: 4px;
+    padding: 0.25rem 0.65rem;
+    background: transparent;
+    color: var(--ht-accent);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.ht-news-toggle:hover {
+    border-color: var(--ht-accent);
+}
+
 .ht-news time {
     color: var(--ht-muted);
     font-size: 0.9rem;

@@ -81,7 +81,7 @@ redirect_from:
 
   <section class="ht-section" id="news">
     <h2 id="news-heading">news</h2>
-    <div class="ht-news-scroll">
+    <div class="ht-news-scroll" id="news-items">
       <ul class="ht-news">
         <li><time datetime="2026-12-03">2026.12.03</time><span>Selected for the <a href="https://grad.tamu.edu/funding/dissertation-fellowships/index.html">Texas A&amp;M University Dissertation Fellowship</a>, one of 20 fellowships offered university-wide for the 2026-2027 academic year.</span></li>
         <li><time>2026.11.08</time><span>Our new paper &ldquo;<a href="https://doi.org/10.1016/j.jtrangeo.2026.104901">Monitoring urban traffic dynamics at high spatiotemporal resolution using distributed acoustic sensing and deep learning</a>&rdquo; is now available online in <em>Journal of Transport Geography</em>.</span></li>
@@ -96,7 +96,8 @@ redirect_from:
         <li><time>2025.10.17</time><span>Successfully passed my Ph.D. preliminary exam at Texas A&amp;M University.</span></li>
       </ul>
     </div>
-    <script src="{{ '/assets/js/news-scroll.js' | relative_url }}" defer></script>
+    <button class="ht-news-toggle" type="button" aria-controls="news-items" hidden>Older news <span aria-hidden="true">&darr;</span></button>
+    <script src="{{ '/assets/js/news-scroll.js?v=20261203-1' | relative_url }}" defer></script>
   </section>
 
   <section class="ht-section" id="publications">
