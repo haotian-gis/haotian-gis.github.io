@@ -83,7 +83,7 @@ redirect_from:
     <h2 id="news-heading">news</h2>
     <div class="ht-news-scroll">
       <ul class="ht-news">
-        <li><time datetime="2026-12-03">2026.12.03</time><span>Selected for the 2026-2027 Texas A&amp;M University Dissertation Fellowship, which will support the final analysis and writing of my dissertation in 2027.</span></li>
+        <li><time datetime="2026-12-03">2026.12.03</time><span>Selected for the <a href="https://grad.tamu.edu/funding/dissertation-fellowships/index.html">Texas A&amp;M University Dissertation Fellowship</a>, one of 20 fellowships offered university-wide for the 2026-2027 academic year.</span></li>
         <li><time>2026.11.08</time><span>Our new paper &ldquo;<a href="https://doi.org/10.1016/j.jtrangeo.2026.104901">Monitoring urban traffic dynamics at high spatiotemporal resolution using distributed acoustic sensing and deep learning</a>&rdquo; is now available online in <em>Journal of Transport Geography</em>.</span></li>
         <li><time>2026.10.14</time><span>Successfully defended my dissertation proposal at Texas A&amp;M University.</span></li>
         <li><time>2026.10.12</time><span>Received a $500 Travel Award for <a href="https://sigspatial2026.sigspatial.org/">ACM SIGSPATIAL 2026</a>.</span></li>
