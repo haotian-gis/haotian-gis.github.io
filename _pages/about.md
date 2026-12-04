@@ -80,20 +80,23 @@ redirect_from:
   </section>
 
   <section class="ht-section" id="news">
-    <h2>news</h2>
-    <ul class="ht-news">
-      <li><time datetime="2026-12-03">2026.12.03</time><span>Selected for the 2026-2027 Texas A&amp;M University Dissertation Fellowship, which will support the final analysis and writing of my dissertation in 2027.</span></li>
-      <li><time>2026.11.08</time><span>Our new paper &ldquo;<a href="https://doi.org/10.1016/j.jtrangeo.2026.104901">Monitoring urban traffic dynamics at high spatiotemporal resolution using distributed acoustic sensing and deep learning</a>&rdquo; is now available online in <em>Journal of Transport Geography</em>.</span></li>
-      <li><time>2026.10.14</time><span>Successfully defended my dissertation proposal at Texas A&amp;M University.</span></li>
-      <li><time>2026.10.12</time><span>Received a $500 Travel Award for <a href="https://sigspatial2026.sigspatial.org/">ACM SIGSPATIAL 2026</a>.</span></li>
-      <li><time>2026.08.05</time><span>My work &ldquo;<a href="https://arxiv.org/abs/2608.29553">BEACON: Behavioral and semantic enrichment of AlphaEarth embeddings through tri-modal contrastive learning</a>&rdquo; was accepted to the <a href="https://sigspatial2026.sigspatial.org/">34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL 2026)</a>.</span></li>
-      <li><time>2026.07.30</time><span>Selected as a TAMIDS Data Science Ambassador for the 2026-2027 cohort.</span></li>
-      <li><time>2026.07.03</time><span>Awarded the <a href="https://cartogis.org/awards/students/">2026 CaGIS Ph.D. Scholarship</a>.</span></li>
-      <li><time>2026.03.20</time><span>Awarded 2nd Place in the AAG RSSG Student Paper Competition.</span></li>
-      <li><time>2026.03.15</time><span>Elected Student Director (Board Member) of the Cyberinfrastructure Specialty Group (CISG), American Association of Geographers (AAG), for the 2026-2027 term.</span></li>
-      <li><time>2026.02.11</time><span>Received AAG International Geographic Information Fund (IGIF) Student Paper Award.</span></li>
-      <li><time>2025.10.17</time><span>Successfully passed my Ph.D. preliminary exam at Texas A&amp;M University.</span></li>
-    </ul>
+    <h2 id="news-heading">news</h2>
+    <div class="ht-news-scroll">
+      <ul class="ht-news">
+        <li><time datetime="2026-12-03">2026.12.03</time><span>Selected for the 2026-2027 Texas A&amp;M University Dissertation Fellowship, which will support the final analysis and writing of my dissertation in 2027.</span></li>
+        <li><time>2026.11.08</time><span>Our new paper &ldquo;<a href="https://doi.org/10.1016/j.jtrangeo.2026.104901">Monitoring urban traffic dynamics at high spatiotemporal resolution using distributed acoustic sensing and deep learning</a>&rdquo; is now available online in <em>Journal of Transport Geography</em>.</span></li>
+        <li><time>2026.10.14</time><span>Successfully defended my dissertation proposal at Texas A&amp;M University.</span></li>
+        <li><time>2026.10.12</time><span>Received a $500 Travel Award for <a href="https://sigspatial2026.sigspatial.org/">ACM SIGSPATIAL 2026</a>.</span></li>
+        <li><time>2026.08.05</time><span>My work &ldquo;<a href="https://arxiv.org/abs/2608.29553">BEACON: Behavioral and semantic enrichment of AlphaEarth embeddings through tri-modal contrastive learning</a>&rdquo; was accepted to the <a href="https://sigspatial2026.sigspatial.org/">34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL 2026)</a>.</span></li>
+        <li><time>2026.07.30</time><span>Selected as a TAMIDS Data Science Ambassador for the 2026-2027 cohort.</span></li>
+        <li><time>2026.07.03</time><span>Awarded the <a href="https://cartogis.org/awards/students/">2026 CaGIS Ph.D. Scholarship</a>.</span></li>
+        <li><time>2026.03.20</time><span>Awarded 2nd Place in the AAG RSSG Student Paper Competition.</span></li>
+        <li><time>2026.03.15</time><span>Elected Student Director (Board Member) of the Cyberinfrastructure Specialty Group (CISG), American Association of Geographers (AAG), for the 2026-2027 term.</span></li>
+        <li><time>2026.02.11</time><span>Received AAG International Geographic Information Fund (IGIF) Student Paper Award.</span></li>
+        <li><time>2025.10.17</time><span>Successfully passed my Ph.D. preliminary exam at Texas A&amp;M University.</span></li>
+      </ul>
+    </div>
+    <script src="{{ '/assets/js/news-scroll.js' | relative_url }}" defer></script>
   </section>
 
   <section class="ht-section" id="publications">

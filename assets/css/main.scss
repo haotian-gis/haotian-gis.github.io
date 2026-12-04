@@ -345,6 +345,16 @@ h1:before, .anchor:before {
     color: var(--ht-ink);
 }
 
+.ht-news-scroll[tabindex] {
+    max-height: var(--ht-news-height);
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+}
+
+.ht-news-scroll .ht-news {
+    margin: 0;
+}
+
 .ht-news time {
     color: var(--ht-muted);
     font-size: 0.9rem;
